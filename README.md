@@ -1,3 +1,3 @@
 # demos-devops-argocd
 
-Demos for the AegoCD gitops tool
+Demos for the ArgoCD gitops tool

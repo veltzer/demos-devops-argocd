@@ -14,7 +14,7 @@ Findings from a code scan on 2026-10-04.
 
 ## Low
 
-- `README.md:2` - typo "AegoCD" (should be ArgoCD); also the README does not mention the `exercises/` layout at all. `config/project.lua:3` already has the correct description.
+- `README.md:2` - the README does not mention the `exercises/` layout at all.
 - `.k8s.conf` - a personal minikube kubeconfig (absolute `/home/mark/.minikube/...` paths, a 2024 cluster IP) that nothing in the repo references; delete it.
 - `exercises/00_install/mapping.yaml` - unreferenced by any exercise or script, and uses Ambassador's `getambassador.io/v2` API which current Emissary releases no longer serve; delete it or wire it into `exercise.md` with a current API version.
 - `exercises/03_argo_command_line/exercise.md:10` - stray `...` line inside the bullet list; replace with real sub-items or remove.
